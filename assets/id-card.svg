@@ -2,14 +2,14 @@
   <style>
     .bg { fill: #0d0d0d; stroke: #2a2a2a; stroke-width: 1.5; }
     .label { font: 500 11px 'Courier New', monospace; fill: #6b6b6b; letter-spacing: 2px; }
-    .name { font: 600 34px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f2f2f2; letter-spacing: 1px; }
+    .name { font: 600 34px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f2f2f2; }
     .role { font: 400 15px 'Courier New', monospace; fill: #a8a8a8; }
     .meta { font: 400 12px 'Courier New', monospace; fill: #7a7a7a; }
     .rule { stroke: #2a2a2a; stroke-width: 1; }
     .accent { fill: #e5e5e5; }
     .cursor { fill: #f2f2f2; animation: blink 1s steps(1) infinite; }
     @keyframes blink { 50% { opacity: 0; } }
-    .type { animation: reveal 2.4s steps(20, end) 0.4s both; }
+    .type { animation: reveal 2.4s steps(14, end) 0.4s both; }
     @keyframes reveal { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
     .fade { animation: fade 1s ease 2.6s both; }
     @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
@@ -19,19 +19,18 @@
   <rect class="accent" x="1" y="1" width="6" height="198" rx="3"/>
 
   <text class="label" x="36" y="38">IDENTITY / DEVELOPER</text>
-  <text class="label" x="640" y="38">ID  code-rh11Reyhan</text>
+  <text class="label" x="764" y="38" text-anchor="end">INDIA</text>
   <line class="rule" x1="36" y1="52" x2="764" y2="52"/>
 
   <g class="type">
-    <text class="name" x="36" y="104">REYHAN</text>
+    <text class="name" x="36" y="104" textLength="310" lengthAdjust="spacingAndGlyphs">REYHAN HOZAIFA</text>
   </g>
-  <rect class="cursor" x="480" y="78" width="3" height="32"/>
+  <rect class="cursor" x="354" y="78" width="3" height="32"/>
 
   <g class="fade">
-    <text class="role" x="36" y="134">AI / ML  ·  Computer Vision  ·  Agentic AI</text>
+    <text class="role" x="36" y="134">Computer Vision  ·  Deep Learning  ·  LLMs</text>
     <line class="rule" x1="36" y1="152" x2="764" y2="152"/>
-    <text class="meta" x="36" y="176">B.Tech CSE, TIET</text>
-    <text class="meta" x="250" y="176">Executive Core, Creative Computing Society</text>
-    <text class="meta" x="640" y="176">India</text>
+    <text class="meta" x="36" y="176">B.Tech CSE · TIET</text>
+    <text class="meta" x="764" y="176" text-anchor="end">Executive Core · Creative Computing Society</text>
   </g>
 </svg>
