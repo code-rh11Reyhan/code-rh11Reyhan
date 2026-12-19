@@ -19,11 +19,11 @@
   <rect class="accent" x="1" y="1" width="6" height="198" rx="3"/>
 
   <text class="label" x="36" y="38">IDENTITY / DEVELOPER</text>
-  <text class="label" x="640" y="38">ID  EREBUS</text>
+  <text class="label" x="640" y="38">ID  code-rh11Reyhan</text>
   <line class="rule" x1="36" y1="52" x2="764" y2="52"/>
 
   <g class="type">
-    <text class="name" x="36" y="104">REYHAN HOZAIFA</text>
+    <text class="name" x="36" y="104">REYHAN</text>
   </g>
   <rect class="cursor" x="480" y="78" width="3" height="32"/>
 
@@ -32,6 +32,6 @@
     <line class="rule" x1="36" y1="152" x2="764" y2="152"/>
     <text class="meta" x="36" y="176">B.Tech CSE, TIET</text>
     <text class="meta" x="250" y="176">Executive Core, Creative Computing Society</text>
-    <text class="meta" x="640" y="176">Punjab, India</text>
+    <text class="meta" x="640" y="176">India</text>
   </g>
 </svg>
